@@ -1,6 +1,6 @@
 *** Settings ***
 Documentation  Login form of the skin layer when the source_users plugin is active (F3).
-...            Version-independent: Plone selectors are in ui_plone*.robot.
+...            Plone selectors are in ui_plone6.robot.
 Resource  communesplone_layout.robot
 Test Setup  Open test browser
 Test Teardown  Close all browsers

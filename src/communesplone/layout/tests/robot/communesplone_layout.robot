@@ -1,7 +1,6 @@
 *** Settings ***
-Documentation  communesplone.layout keywords, built on the ui_plone${PLONE_MAJOR}.robot keywords.
-...            Robot Framework 3.0 syntax (shared with the Plone 4.3 environment).
-Resource  ui_plone${PLONE_MAJOR}.robot
+Documentation  communesplone.layout keywords, built on the ui_plone6.robot keywords.
+Resource  ui_plone6.robot
 
 
 *** Variables ***
@@ -12,7 +11,6 @@ ${SITE_ADMIN}  siteadmin
 ${SITE_ADMIN_PASSWORD}  siteadmin-secret
 ${FOLDER_URL}  ${PLONE_URL}/folder
 ${DOC_URL}  ${FOLDER_URL}/doc
-${CAPTCHA_ERROR}  Please provide the message here above correctly, case sensitive.
 
 
 *** Keywords ***
@@ -41,6 +39,3 @@ The edit form shows all its tabs
     FOR  ${label}  IN  @{OTHER_EDIT_TABS}
         The edit form tab is visible  ${label}
     END
-
-The send-to form shows the captcha error
-    Page should contain  ${CAPTCHA_ERROR}

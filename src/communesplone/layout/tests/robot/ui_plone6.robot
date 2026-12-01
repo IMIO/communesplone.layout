@@ -1,6 +1,5 @@
 *** Settings ***
-Documentation  Plone 6 Classic UI keywords. Same keyword names and arguments as ui_plone4.robot.
-...            Robot Framework 3.0 syntax: shared with the Plone 4.3 (Python 2) environment.
+Documentation  Plone 6 Classic UI keywords.
 ...            Selectors checked on Plone 6.1 (collective.contact.contactlist) and 6.2 (communesplone.layout phase 7).
 Resource  plone/app/robotframework/selenium.robot
 Resource  plone/app/robotframework/keywords.robot
@@ -58,7 +57,7 @@ The personal action is not available
     Page should not contain element  css=#personaltools-${action_id}
 
 The modal is open
-    [Documentation]  Overlay (Plone 4) or modal (Plone 6) showing a form
+    [Documentation]  Modal showing a form
     Wait until element is visible  ${MODAL} form
 
 Modal element
@@ -89,7 +88,7 @@ The page is not found
 The edit link is not available
     Page should not contain element  css=#contentview-edit
 
-# communesplone.layout keywords below: checked on Plone 6.2, except the send-to ones (plone4-only scenario)
+# communesplone.layout keywords below: checked on Plone 6.2
 
 The element is visible
     [Documentation]  Visible, or (expected False) hidden or absent
@@ -136,17 +135,3 @@ The edit form tab is visible
     ${locator}=  Set variable  xpath=//nav[contains(@class, "autotoc-nav")]//a[normalize-space()="${label}"]
     Page should contain element  ${locator}
     The element is visible  ${locator}  ${expected}
-
-Open the send-to form
-    [Arguments]  ${url}
-    Go to  ${url}/@@sendto_form
-
-The captcha is asked
-    Element should be visible  css=input[name="captcha"]
-    Page should contain image  css=img[src$="/@@captcha/image"]
-
-Send the page
-    [Arguments]  ${send_to_address}  ${captcha}
-    Input text  css=#form-widgets-send_to_address  ${send_to_address}
-    Input text  css=input[name="captcha"]  ${captcha}
-    Click button  css=#form-buttons-send

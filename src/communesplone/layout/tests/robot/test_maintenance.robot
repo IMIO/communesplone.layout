@@ -1,6 +1,6 @@
 *** Settings ***
 Documentation  Login page while the source_users plugin is deactivated (F4). Layer MAINTENANCE_ACCEPTANCE.
-...            Version-independent: Plone selectors are in ui_plone*.robot.
+...            Plone selectors are in ui_plone6.robot.
 Resource  communesplone_layout.robot
 Test Setup  Open test browser
 Test Teardown  Close all browsers

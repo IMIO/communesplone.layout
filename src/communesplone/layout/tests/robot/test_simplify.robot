@@ -1,6 +1,6 @@
 *** Settings ***
 Documentation  Editor interface with the simplify profile (F10, F11). Layer SIMPLIFY_ACCEPTANCE.
-...            Version-independent: Plone selectors are in ui_plone*.robot.
+...            Plone selectors are in ui_plone6.robot.
 Resource  communesplone_layout.robot
 Test Setup  Open test browser
 Test Teardown  Close all browsers
