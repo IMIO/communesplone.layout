@@ -8,7 +8,7 @@ Introduction
 
 This product is dedicated to override default plone layout.
 
-Plone 6.2 (Classic UI), Python 3.10+. Plone 4 versions: 4.3.15.1 and older.
+Plone 6.2 (Classic UI), Python 3.11+. Plone 4 versions: 4.3.15.1 and older.
 
 default profile
 ===============
