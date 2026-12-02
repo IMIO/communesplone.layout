@@ -1,7 +1,7 @@
 Changelog
 =========
 
-5.0.0 (unreleased)
+5.0.0 (2026-12-02)
 ------------------
 
 - Plone 6.2 only (Python 3.10+), Plone 4 support dropped; package moved to the `src/` layout.
